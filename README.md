@@ -12,3 +12,8 @@ d’effectuer les opérations de base (addition, soustraction, multiplication, d
 - Reprendre en main Python
 - Publier mon premier projet sur GitHub
 - Comprendre le fonctionnement d’un dépôt
+# Aperçu
+
+Voici un aperçu de la calculatrice en action :
+
+![Capture d'écran de la calculatrice](screenshot.png)
